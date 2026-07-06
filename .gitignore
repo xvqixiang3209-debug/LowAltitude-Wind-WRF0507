@@ -1,0 +1,31 @@
+__pycache__/
+*.pyc
+*.log
+
+# CFD outputs / generated data
+cfd_tem/
+cfd_timeave/
+cfd_tem_rot/
+cfd_timeave_rot/
+vtk/
+visual_check/
+plots/
+
+# large generated files
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.vtk
+*.vti
+*.bin
+*.dat
+
+# huge generated wind profile files
+wind_profile*.csv
+**/wind_profile*.csv
+Cfd_core/core/cfd_core/FluidX3D/wind_profile*.csv
+
+# system/editor
+.vscode/
+.DS_Store

@@ -1,0 +1,22 @@
+# Virtual env at repo root
+/.venv/
+
+# FluidX3D generated folders
+/core/cfd_core/FluidX3D/temp/
+/core/cfd_core/FluidX3D/bin/export/
+/core/cfd_core/FluidX3D/.vs/
+
+# Files anywhere
+*.vcxproj.user
+*.log
+*.vtk
+
+# Ignore all files under /example, including files in subfolders
+/example/**
+
+# Re-allow directories so we can unignore specific files
+!/example/**/
+
+# Do not ignore .luw files under /example at any depth
+!/example/*.luw
+!/example/**/*.luw
